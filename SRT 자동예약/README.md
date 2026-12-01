@@ -1,20 +1,3 @@
----
-id: srt-macro
-title: SRT 자동 예약
-subtitle: 취소표 자동 조회·예약 및 메일 알림
-emoji: 🚄
-period: "2026.01"
-team: 개인 프로젝트
-order: 1
-roles:
-  - 예약 매크로 및 오류 복구 로직
-  - FastAPI 백엔드 / 웹 폼 프론트엔드
-stack:
-  Back-end: [Python, FastAPI, SRTrain, SMTP]
-  Front-end: [HTML, CSS, JavaScript]
-gallery: []
-links: []
----
 # SRT 자동 예약
 
 원하는 구간·날짜·시간대의 SRT 좌석을 주기적으로 조회하다가 빈 좌석이 생기면 바로 예약하고, 결과를 이메일로 알려 주는 프로그램입니다. 처음에는 콘솔 스크립트로 만들었고, 이후 웹 폼에서 조건을 입력하면 서버가 백그라운드 작업으로 돌리는 구조로 확장했습니다.
